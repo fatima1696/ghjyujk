@@ -1,0 +1,86 @@
+{
+  "language": "es",
+  "fps": 30,
+  "duration": 55.0,
+  "durationInFrames": 1650,
+  "words": [],
+  "phrases": [],
+  "scenes": [
+    {
+      "id": 0,
+      "startFrame": 0,
+      "endFrame": 110
+    },
+    {
+      "id": 1,
+      "startFrame": 110,
+      "endFrame": 220
+    },
+    {
+      "id": 2,
+      "startFrame": 220,
+      "endFrame": 330
+    },
+    {
+      "id": 3,
+      "startFrame": 330,
+      "endFrame": 440
+    },
+    {
+      "id": 4,
+      "startFrame": 440,
+      "endFrame": 550
+    },
+    {
+      "id": 5,
+      "startFrame": 550,
+      "endFrame": 660
+    },
+    {
+      "id": 6,
+      "startFrame": 660,
+      "endFrame": 770
+    },
+    {
+      "id": 7,
+      "startFrame": 770,
+      "endFrame": 880
+    },
+    {
+      "id": 8,
+      "startFrame": 880,
+      "endFrame": 990
+    },
+    {
+      "id": 9,
+      "startFrame": 990,
+      "endFrame": 1100
+    },
+    {
+      "id": 10,
+      "startFrame": 1100,
+      "endFrame": 1210
+    },
+    {
+      "id": 11,
+      "startFrame": 1210,
+      "endFrame": 1320
+    },
+    {
+      "id": 12,
+      "startFrame": 1320,
+      "endFrame": 1430
+    },
+    {
+      "id": 13,
+      "startFrame": 1430,
+      "endFrame": 1540
+    },
+    {
+      "id": 14,
+      "startFrame": 1540,
+      "endFrame": 1650
+    }
+  ],
+  "wordCues": {}
+}

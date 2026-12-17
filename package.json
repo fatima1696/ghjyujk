@@ -1,0 +1,22 @@
+{
+  "name": "neck-cracking-stroke-25d-remotion",
+  "version": "2.0.0",
+  "private": true,
+  "description": "2.5D WebGL Depth-Parallax + Live Motion Layers Remotion & Python Bilingual Medical Reel (EN + ES)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:en": "remotion render src/index.ts NeckStroke25D-en output_en.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p",
+    "render:es": "remotion render src/index.ts NeckStroke25D-es output_es.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.242",
+    "@remotion/cli": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}
